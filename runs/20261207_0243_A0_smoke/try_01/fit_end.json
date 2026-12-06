@@ -1,0 +1,10 @@
+{
+  "current_epoch": 3,
+  "global_step": 3,
+  "max_epochs": 3,
+  "should_stop": false,
+  "best_model_path": "/Users/tiepnguyen/Downloads/Master KHMT/GradThesis/Foudation/AMR/runs/20261207_0243_A0_smoke/try_01/ckpt/epoch=2-step=3.ckpt",
+  "best_model_score": 0.5086994171142578,
+  "accelerator": "CPUAccelerator",
+  "num_devices": 1
+}

@@ -1,0 +1,15 @@
+- data.input_dir=data/raw/data/extracted_unitigs
+- data.antimicrobial=vancomycin
+- data.labels=data/raw/data/ast_labels.csv
+- data.whole_ids=data/raw/data/whole.ids
+- data.train_ids=data/raw/data/train.ids
+- data.val_ids=data/raw/data/val.ids
+- data.predict_ids=data/raw/data/predict.ids
+- adj_matrix.file_path_1=data/raw/data/fcgr_adj_matrix.csv
+- adj_matrix.file_path_2=data/raw/data/snps_adj_matrix.csv
+- trainer.model_checkpoint.dirpath=runs/20261207_0243_A0_smoke/try_02/ckpt
+- trainer.default_root_dir=runs/20261207_0243_A0_smoke/try_02/lightning_root
+- trainer.max_epochs=3
+- trainer.accelerator=cpu
+- trainer.devices=1
+- trainer.seed=222

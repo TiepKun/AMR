@@ -1,0 +1,29 @@
+A0 SMOKE TEST - AMR-GNN (external/amr-gnn @ b6b599c), E. faecium - vancomycin, 3 epoch, CPU (Mac M4)
+Day la smoke test (chay thong pipeline), KHONG phai tai lap ket qua; 3 epoch khong the so voi 200 epoch cua tac gia.
+Wrapper monkeypatch trong process (Trainer + create_graph_dataset), khong sua ma tac gia; seed khong dam bao bit-exact.
+try dir: runs/20261207_0243_A0_smoke/try_02
+
+[PASS] exit code == 0  -- exit_code='0'
+[PASS] metrics_epoch.jsonl: dung 3 dong epoch 0,1,2  -- 3 dong
+[PASS] train/val loss va auroc huu han (khong NaN/thieu)  -- 
+[PASS] train_loss > 0 va val_loss > 0  -- 
+[PASS] fit_end.json: current_epoch == 3  -- 3
+[PASS] dung 1 .ckpt va doc duoc  -- epoch=2-step=3.ckpt epoch=2 global_step=3 n_state=21
+[PASS] mask tong 1668/418/522 va S/R khop ky vong  -- train=(1668, 804, 864); val=(418, 201, 217); predict=(522, 251, 271)
+[PASS] n_nodes == 2608, x.shape == [2608, 862]  -- [2608, 862]
+[PASS] isolate_codes trung thu tu cot ma tran ke (va 2 ma tran cung cot/index)  -- {'isolate_codes_equal_adj1_columns': True, 'adj1_columns_equal_adj2_columns': True, 'adj1_index_equal_adj2_index': True, 'adj1_index_str_equal_columns': True, 'adj1_index_dtype': 'float64'}
+[PASS] mask doi mot khong giao  -- {'train&val': 0, 'predict&train': 0, 'predict&val': 0}
+[PASS] warnings.txt khong co label/missing/index/mask/NaN; log khong co loi du lieu  -- 0 dong warning; khop cam: [] []
+[PASS] REPO external/amr-gnn git status sach  -- sach
+
+Bang loss/AUROC theo epoch:
+epoch | train_loss | val_loss | train_auroc | val_auroc | lr | epoch_s
+    0 | 1.124914 | 0.645277 | 0.4577 | 0.4888 | 0.001 | 0.068
+    1 | 0.825353 | 0.597563 | 0.5325 | 0.7563 | 0.001 | 0.057
+    2 | 0.827925 | 0.508699 | 0.5219 | 0.9363 | 0.001 | 0.06
+
+class_weight (S/R) = [0.9289940828402367]; edges fcgr=29070 snps=27394 (directed COO)
+
+Thoi gian tong (wrapper): 4.02 s; torch 2.9.1
+
+TONG: PASS

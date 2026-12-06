@@ -1,0 +1,244 @@
+{
+  "antimicrobial": "vancomycin",
+  "expected": {
+    "train": [
+      804,
+      864
+    ],
+    "val": [
+      201,
+      217
+    ],
+    "predict": [
+      251,
+      271
+    ]
+  },
+  "n_ids": {
+    "whole": 2608,
+    "train": 1668,
+    "val": 418,
+    "predict": 522
+  },
+  "n_unique_ids": {
+    "whole": 2608,
+    "train": 1668,
+    "val": 418,
+    "predict": 522
+  },
+  "labels_columns": [
+    "id",
+    "linezolid",
+    "vancomycin"
+  ],
+  "counts": {
+    "train": {
+      "S": 804,
+      "R": 864,
+      "n": 1668
+    },
+    "val": {
+      "S": 201,
+      "R": 217,
+      "n": 418
+    },
+    "predict": {
+      "S": 251,
+      "R": 271,
+      "n": 522
+    },
+    "whole": {
+      "S": 1256,
+      "R": 1352,
+      "n": 2608
+    }
+  },
+  "author_read_vs_dtype_str": {
+    "whole": {
+      "n_diff": 0,
+      "examples_str_vs_author": [],
+      "author_unique": 2608,
+      "str_unique": 2608
+    },
+    "train": {
+      "n_diff": 0,
+      "examples_str_vs_author": [],
+      "author_unique": 1668,
+      "str_unique": 1668
+    },
+    "val": {
+      "n_diff": 0,
+      "examples_str_vs_author": [],
+      "author_unique": 418,
+      "str_unique": 418
+    },
+    "predict": {
+      "n_diff": 0,
+      "examples_str_vs_author": [],
+      "author_unique": 522,
+      "str_unique": 522
+    },
+    "labels_id": {
+      "n_diff": 0,
+      "examples_str_vs_author": [],
+      "dtype_author": "float64"
+    }
+  },
+  "adj": {
+    "fcgr_shape": [
+      2608,
+      2608
+    ],
+    "snps_shape": [
+      2608,
+      2608
+    ],
+    "n_cols_str": 2608,
+    "fcgr": {
+      "nnz_directed": 29070,
+      "edges_undirected": 14535
+    },
+    "snps": {
+      "nnz_directed": 27394,
+      "edges_undirected": 13697
+    },
+    "unique_values_head": {
+      "fcgr": [
+        0,
+        1
+      ],
+      "snps": [
+        0,
+        1
+      ]
+    },
+    "cols_in_whole": 2608,
+    "cols_not_in_whole": 0
+  },
+  "pt": {
+    "missing": 0,
+    "lengths": [
+      862
+    ],
+    "files_with_non01": 0,
+    "n_files_dir": 2872
+  },
+  "checks": [
+    {
+      "name": "whole.ids 2608 dong",
+      "pass": true,
+      "detail": "2608"
+    },
+    {
+      "name": "ID khong trung trong tung tap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ast_labels co cot id va vancomycin",
+      "pass": true,
+      "detail": "['id', 'linezolid', 'vancomycin']"
+    },
+    {
+      "name": "ast_labels id duy nhat",
+      "pass": true,
+      "detail": "2872/2872"
+    },
+    {
+      "name": "whole subset labels",
+      "pass": true,
+      "detail": "thieu 0: []"
+    },
+    {
+      "name": "nhan vancomycin khong rong tren whole",
+      "pass": true,
+      "detail": "rong=0"
+    },
+    {
+      "name": "nhan chi {0,1}",
+      "pass": true,
+      "detail": "[0, 1]"
+    },
+    {
+      "name": "train/val/predict doi mot khong giao",
+      "pass": true,
+      "detail": "tv=0 tp=0 vp=0"
+    },
+    {
+      "name": "hop 3 tap == whole",
+      "pass": true,
+      "detail": "hop=2608 whole=2608"
+    },
+    {
+      "name": "train S/R == 804/864",
+      "pass": true,
+      "detail": "thuc te S=804 R=864 (lech S +0, R +0)"
+    },
+    {
+      "name": "val S/R == 201/217",
+      "pass": true,
+      "detail": "thuc te S=201 R=217 (lech S +0, R +0)"
+    },
+    {
+      "name": "predict S/R == 251/271",
+      "pass": true,
+      "detail": "thuc te S=251 R=271 (lech S +0, R +0)"
+    },
+    {
+      "name": "cach doc tac gia == dtype=str (so ID khac = 0)",
+      "pass": true,
+      "detail": "{'whole': 0, 'train': 0, 'val': 0, 'predict': 0, 'labels_id': 0}"
+    },
+    {
+      "name": "cot hai ma tran ke giong het (str, thu tu)",
+      "pass": true,
+      "detail": "2608 vs 2608"
+    },
+    {
+      "name": "index == cot (fcgr, str)",
+      "pass": true,
+      "detail": "2608 vs 2608"
+    },
+    {
+      "name": "ma tran ke vuong",
+      "pass": true,
+      "detail": "(2608, 2608) (2608, 2608)"
+    },
+    {
+      "name": "ma tran ke doi xung",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "duong cheo = 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "whole subset cot ma tran ke (str)",
+      "pass": true,
+      "detail": "thieu 0"
+    },
+    {
+      "name": "so cot ma tran ke thuoc whole == 2608",
+      "pass": true,
+      "detail": "2608"
+    },
+    {
+      "name": "du 2608 .pt cho whole",
+      "pass": true,
+      "detail": "thieu 0: []"
+    },
+    {
+      "name": ".pt cung do dai",
+      "pass": true,
+      "detail": "[862]"
+    },
+    {
+      "name": ".pt chi gom {0,1}",
+      "pass": true,
+      "detail": "0 file"
+    }
+  ],
+  "all_pass": true
+}

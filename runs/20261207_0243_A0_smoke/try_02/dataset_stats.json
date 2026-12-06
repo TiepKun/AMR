@@ -1,0 +1,53 @@
+{
+  "n_nodes": 2608,
+  "x_shape": [
+    2608,
+    862
+  ],
+  "x_dtype": "torch.float32",
+  "y_shape": [
+    2608,
+    1
+  ],
+  "n_edges_directed_1(fcgr)": 29070,
+  "n_edges_directed_2(snps)": 27394,
+  "adj_nnz_1": 29070,
+  "adj_nnz_2": 27394,
+  "masks": {
+    "train": {
+      "n": 1668,
+      "S": 804,
+      "R": 864
+    },
+    "val": {
+      "n": 418,
+      "S": 201,
+      "R": 217
+    },
+    "test": null,
+    "predict": {
+      "n": 522,
+      "S": 251,
+      "R": 271
+    }
+  },
+  "isolate_codes_equal_adj1_columns": true,
+  "adj1_columns_equal_adj2_columns": true,
+  "adj1_index_dtype": "float64",
+  "adj1_index_equal_adj2_index": true,
+  "adj1_index_str_equal_columns": true,
+  "n_unique_isolate_codes": 2608,
+  "y_counts_all": {
+    "S": 1256,
+    "R": 1352
+  },
+  "class_weight_formula": "y.eq(0).sum / y.eq(1).sum (src/train.py)",
+  "class_weight": [
+    0.9289940828402367
+  ],
+  "mask_overlap": {
+    "train&val": 0,
+    "predict&train": 0,
+    "predict&val": 0
+  }
+}

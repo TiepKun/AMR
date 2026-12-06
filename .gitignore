@@ -1,0 +1,6 @@
+.tools/
+.venvs/
+external/amr-gnn/
+data/raw/
+__pycache__/
+.pytest_cache/

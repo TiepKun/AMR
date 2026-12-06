@@ -1,0 +1,33 @@
+== T03 env build (plan E1: uv sync --locked --no-dev), 2026-12-07 02:59:25
+ROOT=thu muc goc; REPO=external/amr-gnn; VENV=.venvs/amrgnn-b6b599c
+== buoc dung: E1 (khong phai E1b/E2/E3), khong relock; uv.lock khong doi
+conda create -p .tools/uv-env python=3.12 ; pip install uv==0.9.16
+(cd external/amr-gnn && UV_PROJECT_ENVIRONMENT=../../.venvs/amrgnn-b6b599c ../../.tools/uv-env/bin/uv sync --locked --no-dev)  -> exit 0
+== uv: uv 0.9.16 (a63e5b62e 2025-12-06)
+== REPO git status truoc/sau sync (rong = sach):
+b6b599cfcd97b0cf1cd4af3c74ac40ad5c858164
+== env check
+/Users/tiepnguyen/Downloads/Master KHMT/GradThesis/Foudation/AMR/.venvs/amrgnn-b6b599c/lib/python3.11/site-packages/lightning/fabric/__init__.py:40: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+<stdin>:4: DeprecationWarning: 
+Pyarrow will become a required dependency of pandas in the next major release of pandas (pandas 3.0),
+(to allow more performant data types, such as the Arrow string type, and better interoperability with other libraries)
+but was not found to be installed on your system.
+If this would cause problems for you,
+please provide us feedback at https://github.com/pandas-dev/pandas/issues/54466
+        
+python 3.11.7 (main, Jan  7 2024, 23:23:46) [Clang 16.0.3 ]
+platform.machine() arm64
+torch 2.9.1
+torch_geometric 2.4.0
+lightning 2.2.0
+numpy 1.26.4
+pandas 2.2.0
+sklearn 1.4.0
+scipy 1.16.3
+torchmetrics 1.8.2
+einops 0.7.0
+hydra 1.3.2
+omegaconf 2.3.0
+GCNConv(4,2) out (3, 2)
+mps.is_available True (smoke chay accelerator=cpu)
+ENV CHECK OK

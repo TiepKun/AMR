@@ -1,0 +1,41 @@
+== A0 SMOKE TEST (3 epoch, CPU) - khong phai tai lap; wrapper monkeypatch, khong sua ma tac gia ==
+/Users/tiepnguyen/Downloads/Master KHMT/GradThesis/Foudation/AMR/.venvs/amrgnn-b6b599c/lib/python3.11/site-packages/lightning/fabric/__init__.py:40: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+overrides: ['data.input_dir=data/raw/data/extracted_unitigs', 'data.antimicrobial=vancomycin', 'data.labels=data/raw/data/ast_labels.csv', 'data.whole_ids=data/raw/data/whole.ids', 'data.train_ids=data/raw/data/train.ids', 'data.val_ids=data/raw/data/val.ids', 'data.predict_ids=data/raw/data/predict.ids', 'adj_matrix.file_path_1=data/raw/data/fcgr_adj_matrix.csv', 'adj_matrix.file_path_2=data/raw/data/snps_adj_matrix.csv', 'trainer.model_checkpoint.dirpath=runs/20261207_0243_A0_smoke/try_01/ckpt', 'trainer.default_root_dir=runs/20261207_0243_A0_smoke/try_01/lightning_root', 'trainer.max_epochs=3', 'trainer.accelerator=cpu', 'trainer.devices=1', 'trainer.seed=222', 'hydra.run.dir=runs/20261207_0243_A0_smoke/try_01/hydra', 'hydra.job.chdir=false']
+Training started... with Hydra config.
+Seed set to 222
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+/Users/tiepnguyen/Downloads/Master KHMT/GradThesis/Foudation/AMR/.venvs/amrgnn-b6b599c/lib/python3.11/site-packages/lightning/pytorch/trainer/setup.py:187: GPU available but not used. You can set it by doing `Trainer(accelerator='gpu')`.
+
+  | Name     | Type        | Params
+-----------------------------------------
+0 | auroc_fn | BinaryAUROC | 0     
+1 | model    | GNNModel    | 128 K 
+2 | loss_fn  | BCELoss     | 0     
+-----------------------------------------
+128 K     Trainable params
+0         Non-trainable params
+128 K     Total params
+0.514     Total estimated model params size (MB)
+Sanity Checking: |          | 0/? [00:00<?, ?it/s]/Users/tiepnguyen/Downloads/Master KHMT/GradThesis/Foudation/AMR/.venvs/amrgnn-b6b599c/lib/python3.11/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:441: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=9` in the `DataLoader` to improve performance.
+Sanity Checking:   0%|          | 0/1 [00:00<?, ?it/s]Sanity Checking DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s]/Users/tiepnguyen/Downloads/Master KHMT/GradThesis/Foudation/AMR/.venvs/amrgnn-b6b599c/lib/python3.11/site-packages/lightning/pytorch/utilities/data.py:77: Trying to infer the `batch_size` from an ambiguous collection. The batch size we found is 2608. To avoid any miscalculations, use `self.log(..., batch_size=batch_size)`.
+Sanity Checking DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 22.73it/s]                                                                           /Users/tiepnguyen/Downloads/Master KHMT/GradThesis/Foudation/AMR/.venvs/amrgnn-b6b599c/lib/python3.11/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:441: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=9` in the `DataLoader` to improve performance.
+Training: |          | 0/? [00:00<?, ?it/s]Training:   0%|          | 0/1 [00:00<?, ?it/s]Epoch 0:   0%|          | 0/1 [00:00<?, ?it/s] Epoch 0: 100%|██████████| 1/1 [00:00<00:00, 19.61it/s]Epoch 0: 100%|██████████| 1/1 [00:00<00:00, 19.56it/s]
+Validation: |          | 0/? [00:00<?, ?it/s][A
+Validation:   0%|          | 0/1 [00:00<?, ?it/s][A
+Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 59.86it/s][A
+                                                                      [AEpoch 0: 100%|██████████| 1/1 [00:00<00:00, 14.45it/s]Epoch 0: 100%|██████████| 1/1 [00:00<00:00, 14.36it/s]Epoch 0:   0%|          | 0/1 [00:00<?, ?it/s]        Epoch 1:   0%|          | 0/1 [00:00<?, ?it/s]Epoch 1: 100%|██████████| 1/1 [00:00<00:00, 24.60it/s]Epoch 1: 100%|██████████| 1/1 [00:00<00:00, 24.53it/s]
+Validation: |          | 0/? [00:00<?, ?it/s][A
+Validation:   0%|          | 0/1 [00:00<?, ?it/s][A
+Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 54.59it/s][A
+                                                                      [AEpoch 1: 100%|██████████| 1/1 [00:00<00:00, 16.47it/s]Epoch 1: 100%|██████████| 1/1 [00:00<00:00, 16.39it/s]Epoch 1:   0%|          | 0/1 [00:00<?, ?it/s]        Epoch 2:   0%|          | 0/1 [00:00<?, ?it/s]Epoch 2: 100%|██████████| 1/1 [00:00<00:00, 24.27it/s]Epoch 2: 100%|██████████| 1/1 [00:00<00:00, 24.22it/s]
+Validation: |          | 0/? [00:00<?, ?it/s][A
+Validation:   0%|          | 0/1 [00:00<?, ?it/s][A
+Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 57.95it/s][A
+                                                                      [AEpoch 2: 100%|██████████| 1/1 [00:00<00:00, 16.60it/s]Epoch 2: 100%|██████████| 1/1 [00:00<00:00, 16.50it/s]`Trainer.fit` stopped: `max_epochs=3` reached.
+Epoch 2: 100%|██████████| 1/1 [00:00<00:00, 15.80it/s]

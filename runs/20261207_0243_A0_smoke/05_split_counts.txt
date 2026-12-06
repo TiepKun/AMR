@@ -1,0 +1,31 @@
+# 05 split counts (vancomycin); ID doc bang dtype=str
+train    n= 1668 S=  804 R=  864  ky vong S=804 R=864
+val      n=  418 S=  201 R=  217  ky vong S=201 R=217
+predict  n=  522 S=  251 R=  271  ky vong S=251 R=271
+whole    n= 2608 S= 1256 R= 1352
+
+[PASS] whole.ids 2608 dong  -- 2608
+[PASS] ID khong trung trong tung tap  -- 
+[PASS] ast_labels co cot id va vancomycin  -- ['id', 'linezolid', 'vancomycin']
+[PASS] ast_labels id duy nhat  -- 2872/2872
+[PASS] whole subset labels  -- thieu 0: []
+[PASS] nhan vancomycin khong rong tren whole  -- rong=0
+[PASS] nhan chi {0,1}  -- [0, 1]
+[PASS] train/val/predict doi mot khong giao  -- tv=0 tp=0 vp=0
+[PASS] hop 3 tap == whole  -- hop=2608 whole=2608
+[PASS] train S/R == 804/864  -- thuc te S=804 R=864 (lech S +0, R +0)
+[PASS] val S/R == 201/217  -- thuc te S=201 R=217 (lech S +0, R +0)
+[PASS] predict S/R == 251/271  -- thuc te S=251 R=271 (lech S +0, R +0)
+[PASS] cach doc tac gia == dtype=str (so ID khac = 0)  -- {'whole': 0, 'train': 0, 'val': 0, 'predict': 0, 'labels_id': 0}
+[PASS] cot hai ma tran ke giong het (str, thu tu)  -- 2608 vs 2608
+[PASS] index == cot (fcgr, str)  -- 2608 vs 2608
+[PASS] ma tran ke vuong  -- (2608, 2608) (2608, 2608)
+[PASS] ma tran ke doi xung  -- 
+[PASS] duong cheo = 0  -- 
+[PASS] whole subset cot ma tran ke (str)  -- thieu 0
+[PASS] so cot ma tran ke thuoc whole == 2608  -- 2608
+[PASS] du 2608 .pt cho whole  -- thieu 0: []
+[PASS] .pt cung do dai  -- [862]
+[PASS] .pt chi gom {0,1}  -- 0 file
+
+TONG: PASS

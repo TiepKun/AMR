@@ -1,0 +1,19 @@
+== sw_vers ==
+ProductName:		macOS
+ProductVersion:		26.2
+BuildVersion:		25C56
+== uname -m: arm64
+== cpu: Apple M4
+== RAM: 16.00 GiB
+== disk free:
+/dev/disk3s5   460Gi   324Gi    87Gi    79%    3.0M  916M    0%   /System/Volumes/Data
+== python3: /opt/homebrew/bin/python3 -> 3.14.5 arm64 Darwin-25.2.0-arm64-arm-64bit-Mach-O
+== uv run python: (eval):8: command not found: uv
+== conda: conda 25.7.0
+== git: git version 2.50.1 (Apple Git-155)
+== uv: (eval):11: command not found: uv
+== gdown: 
+== ghi chu (agent T01)
+python3 (/opt/homebrew/bin/python3 3.14.5) chay duoc nhung import pyexpat loi: Symbol not found _XML_SetAllocTrackerActivationThreshold (libexpat lech). pip --user gdown khong dung duoc tren interpreter nay.
+uv: khong co trong PATH. conda 25.7.0 co san.
+gdown: cai trong conda env tao tai scratchpad (python 3.12.16, arm64) -> gdown 6.5.2. Khong dung venv 3.14 (ensurepip loi).

@@ -1,0 +1,6 @@
+file: data/raw/data.tar.gz
+size_bytes: 1141640
+sha256: e24da96716af03f9c13830b09da0c99e1aed43332300b356c65216a53ef32eb0
+expected: e24da96716af03f9c13830b09da0c99e1aed43332300b356c65216a53ef32eb0
+RESULT: MATCH
+download_method: gdown 6.5.2 (CLI positional id) in conda env python 3.12 at scratchpad/gdown-env

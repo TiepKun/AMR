@@ -1,0 +1,1 @@
+try_01: train/pipeline OK nhung RESULT FAIL do loi trong phep kiem cua wrapper (so sanh index float64 cua ma tran ke voi cot chuoi). Khong phai loi du lieu/moi truong: str(index)==cot cho ca 2608 dong. Da sua phep kiem; chay lai thanh try_02. Giu try_01 lam bang chung.
