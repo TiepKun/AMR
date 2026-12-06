@@ -1,0 +1,49 @@
+# Tham số cho pipeline MPN. Mọi script trong src/ đọc file này.
+# Giữ mọi ID ở dạng chuỗi (str) ở mọi nơi.
+
+dataset:
+  name: "mpn"
+  taxon_id: 2104                  # Mycoplasma pneumoniae trên BV-BRC
+  reference_id: "272634.6"        # M129, NC_000912
+  n_genomes: null                 # null = lấy tất cả; đặt số để thử trước
+
+paths:
+  fasta_dir: "data/raw/fasta"
+  meta_dir: "data/meta"
+  labels_dir: "data/labels"
+  out_dir: "runs"
+
+kmer:
+  k: 31
+  canonical: true
+  circular: true                  # genome vi khuẩn là vòng
+
+unitig:
+  min_freq: 0.05                  # lọc tần suất kiểu AMR-GNN
+  max_freq: 0.95
+
+fcgr:
+  k: 7                            # -> ảnh 128 x 128
+
+snp:
+  anchor_k: 25
+  max_gap: 3000
+  drop_dense_clusters: true       # >=3 SNP trong 20 bp
+  dense_window: 20
+
+graph:
+  retaining_pmille: 2             # giống conf/config.yaml của AMR-GNN
+  use_decoupling: false           # cần bảng ST; MPN chưa có
+
+rrna:
+  lsu_start: 120057               # toạ độ 23S trên M129 (1-based)
+  lsu_end: 122949
+  ssu_start: 118311
+  ssu_end: 119832
+  macrolide_positions: [2063, 2064, 2067, 2617]   # ĐÁNH SỐ MPN, không phải E. coli
+
+split:
+  seed: 42
+  strategy: "group"               # "group" theo dòng; "random" chỉ để so sánh
+  test_frac: 0.2
+  val_frac: 0.2

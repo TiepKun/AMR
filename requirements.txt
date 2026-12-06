@@ -1,0 +1,11 @@
+# Phần tạo đặc trưng (CPU, chạy được trên macOS arm64)
+numpy>=1.26
+pandas>=2.2
+biopython>=1.83
+pyrodigal>=3.7
+matplotlib>=3.8
+scikit-learn==1.4.0
+xgboost>=2.0
+
+# Ghi chú: phần AMR-GNN KHÔNG cài ở đây.
+# Repo của tác giả dùng uv + pyproject riêng; xem docs/01_chay_bai_A_tren_du_lieu_tac_gia.md
