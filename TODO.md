@@ -34,3 +34,8 @@ RUN = `runs/20261207_0243_A0_smoke`
 - [x] [DONE] N3 — Nghi vấn: utils.py đọc .ids/labels bằng pd.read_csv không dtype (ID dạng x.1230 → x.123); Kết quả: check_splits.py → 0 ID khác nhau giữa cách đọc của tác giả và dtype=str ở whole/train/val/predict/labels (RUN/05_split_counts.txt); lỗi không tái hiện trên dữ liệu này.
 - A0 PASS chỉ là smoke test (3 epoch). train_auroc ~0.5 ở 3 epoch không có ý nghĩa đánh giá. Không có số nào ở đây để so với bài báo.
 - Chưa commit: scripts/, tests/test_check_run.py, runs/20261207_0243_A0_smoke/ (có ckpt, nên kiểm kích thước), .gitignore, TODO/WORKLOG. .vscode/ chưa rõ nguồn.
+
+## Phát hiện từ notebook 04 (Colab 200 epoch + kiểm cục bộ, 07/12/2026)
+- [ ] [TODO] N4 — Đồ thị của gói dữ liệu gần như vô dụng cho 93,5% node: FCGR = 1 clique đúng 171 node (14.535 = C(171,2)); SNP = 1 thành phần 166 node + 2 cặp; 2.437/2.438 node cô lập. Cần xác minh nguyên nhân (nghi: quy tắc ngưỡng + hòa khoảng cách) — chưa kết luận.
+- [ ] [TODO] N5 — Cả 37 node predict nằm trong clique nhận CÙNG một xác suất (0,6367) → 21 R đúng, 16 S sai (16/18 FP của mô hình). Bỏ cạnh (1 seed): AUROC 0,9983, Sp 237/251, tốt hơn có cạnh (0,9959; 233/251). Cần lặp nhiều seed trước khi kết luận.
+- N2 thêm bằng chứng yếu: ablation local 3 epoch, class_weight bật/tắt cho AUROC 0,9153 vs 0,9154 (class_weight là số vô hướng 0,929).
